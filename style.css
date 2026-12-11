@@ -1,0 +1,601 @@
+@import url('https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Noto+Nastaliq+Urdu:wght@400;600&family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap');
+
+:root {
+  --bg-beige: #fdfbf7;
+  --bg-offwhite: #fdfbf7;
+  --bg-card: #fffdf9;
+  --tea-pink: #a85568;
+  --tea-pink-dark: #8c4152;
+  --tea-pink-soft: #ead6da;
+  --text-dark: #3b2a2e;
+  --text-muted: #6d555b;
+  --text-light: #fdfbf7;
+  --shadow-soft: 0 8px 24px rgba(140, 65, 82, 0.1);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: var(--bg-offwhite);
+  color: var(--text-dark);
+  line-height: 1.7;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  border: 8px solid var(--tea-pink);
+}
+
+/* Header */
+.site-header {
+  background-color: var(--tea-pink);
+  color: var(--text-light);
+  text-align: center;
+  padding: 1.8rem 1.5rem 1.3rem;
+}
+
+.site-header h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.3rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  margin-bottom: 0.3rem;
+}
+
+.site-header .tagline {
+  font-size: 0.98rem;
+  font-weight: 300;
+  color: #faeff1;
+  margin-bottom: 1rem;
+}
+
+.main-nav {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-top: 0.6rem;
+}
+
+.main-nav a {
+  color: var(--text-light);
+  text-decoration: none;
+  font-size: 0.88rem;
+  font-weight: 500;
+  padding: 0.4rem 0.95rem;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.main-nav a:hover,
+.main-nav a.active {
+  background-color: var(--bg-offwhite);
+  color: var(--tea-pink-dark);
+}
+
+/* Main container */
+main {
+  flex: 1;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 2.5rem 1.5rem;
+}
+
+/* Hero Section (Homepage) */
+.hero-section {
+  background: linear-gradient(135deg, var(--bg-offwhite) 0%, var(--bg-beige) 100%);
+  padding: 3rem 1.5rem;
+}
+
+.hero-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2.5rem;
+}
+
+.hero-text {
+  flex: 1.2;
+}
+
+.hero-eyebrow {
+  display: inline-block;
+  font-size: 0.82rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  color: var(--tea-pink-dark);
+  margin-bottom: 0.6rem;
+}
+
+.hero-text h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.5rem;
+  line-height: 1.2;
+  color: var(--text-dark);
+  margin-bottom: 1rem;
+}
+
+.hero-text p {
+  font-size: 1.05rem;
+  color: var(--text-muted);
+  max-width: 520px;
+  margin-bottom: 1.5rem;
+}
+
+.hero-cta {
+  display: inline-block;
+  background-color: var(--tea-pink);
+  color: var(--text-light);
+  text-decoration: none;
+  padding: 0.75rem 1.6rem;
+  border-radius: 999px;
+  font-weight: 500;
+  font-size: 0.95rem;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.hero-cta:hover {
+  background-color: var(--tea-pink-dark);
+  transform: translateY(-2px);
+}
+
+/* Side-by-side vertical 2-photo layout on right (matching reference) */
+.hero-images {
+  flex: 1;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(150px, 210px));
+  gap: 1.1rem;
+  justify-content: center;
+  align-items: center;
+}
+
+.image-frame {
+  width: 100%;
+  border: 4px solid var(--tea-pink);
+  border-radius: 28px;
+  overflow: hidden;
+  background-color: var(--bg-card);
+  box-shadow: var(--shadow-soft);
+}
+
+.image-frame img {
+  width: 100%;
+  height: 360px;
+  object-fit: cover;
+  display: block;
+}
+
+/* Tea Pink Accent Strip */
+.accent-strip {
+  background-color: var(--tea-pink-dark);
+  color: var(--text-light);
+  text-align: center;
+  padding: 1rem 1.5rem;
+  font-size: 0.95rem;
+  letter-spacing: 0.4px;
+}
+
+/* Journey / Feature Buttons Section */
+.journey-section {
+  background-color: var(--bg-offwhite);
+  text-align: center;
+  padding: 3.5rem 1.5rem;
+}
+
+.journey-section h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.1rem;
+  color: var(--text-dark);
+  margin-bottom: 0.5rem;
+}
+
+.journey-subtitle {
+  color: var(--text-muted);
+  margin-bottom: 2.2rem;
+  font-size: 0.98rem;
+}
+
+.journey-rows {
+  max-width: 960px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+.journey-row-top {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.2rem;
+}
+
+.journey-row-bottom {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(220px, 305px));
+  justify-content: center;
+  gap: 1.2rem;
+}
+
+.journey-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--bg-beige);
+  border: 2px solid var(--tea-pink);
+  border-radius: 18px;
+  padding: 1.6rem 1.2rem;
+  text-decoration: none;
+  color: var(--text-dark);
+  box-shadow: var(--shadow-soft);
+  transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+.journey-btn:hover {
+  background-color: var(--tea-pink);
+  color: var(--text-light);
+  transform: translateY(-3px);
+}
+
+.journey-btn .btn-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 0.3rem;
+}
+
+.journey-btn .btn-desc {
+  font-size: 0.85rem;
+  opacity: 0.85;
+}
+
+/* Subpage Header Title */
+.page-intro {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.page-intro h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2rem;
+  color: var(--tea-pink-dark);
+  margin-bottom: 0.4rem;
+}
+
+.page-intro p {
+  color: var(--text-muted);
+  font-size: 0.96rem;
+}
+
+/* Cards & Text Styling */
+.card {
+  background-color: var(--bg-card);
+  border: 2px solid var(--tea-pink-soft);
+  border-left: 5px solid var(--tea-pink);
+  border-radius: 14px;
+  padding: 1.5rem 1.6rem;
+  margin-bottom: 1.25rem;
+  box-shadow: 0 4px 14px rgba(59, 42, 46, 0.05);
+}
+
+.card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.8rem;
+  gap: 0.5rem;
+}
+
+.item-number {
+  font-weight: 600;
+  color: var(--tea-pink-dark);
+  font-size: 0.92rem;
+}
+
+.count-badge {
+  background-color: var(--tea-pink);
+  color: var(--text-light);
+  font-size: 0.82rem;
+  font-weight: 600;
+  padding: 0.22rem 0.7rem;
+  border-radius: 999px;
+}
+
+.arabic-text {
+  font-family: 'Amiri', serif;
+  font-size: 1.65rem;
+  line-height: 2.1;
+  direction: rtl;
+  text-align: right;
+  color: #2b1d20;
+  margin-bottom: 0.85rem;
+}
+
+.urdu-text {
+  font-family: 'Noto Nastaliq Urdu', 'Amiri', serif;
+  font-size: 1.05rem;
+  line-height: 2.1;
+  direction: rtl;
+  text-align: right;
+  color: var(--text-dark);
+  margin-bottom: 0.75rem;
+}
+
+.reference-text {
+  font-size: 0.86rem;
+  color: var(--tea-pink-dark);
+  font-weight: 500;
+  text-align: right;
+  direction: rtl;
+}
+
+/* Significance Box on 40 Ahadith (darker distinct box) */
+.significance-box {
+  background-color: var(--tea-pink-dark);
+  color: var(--text-light);
+  border: 3px solid #6e303f;
+  border-radius: 16px;
+  padding: 1.8rem;
+  margin-bottom: 2.2rem;
+  box-shadow: var(--shadow-soft);
+}
+
+.significance-box h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.45rem;
+  color: var(--text-light);
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+.significance-item {
+  background-color: rgba(255, 253, 249, 0.96);
+  color: var(--text-dark);
+  border-radius: 12px;
+  padding: 1.2rem;
+  margin-bottom: 1rem;
+  border: 1px solid var(--tea-pink-soft);
+}
+
+.significance-item:last-child {
+  margin-bottom: 0;
+}
+
+.note-small {
+  font-size: 0.84rem;
+  color: var(--text-muted);
+  margin-top: 0.4rem;
+}
+
+/* Quran Jar */
+.jar-categories {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem;
+  margin-bottom: 2rem;
+}
+
+.jar-btn {
+  background-color: var(--bg-beige);
+  color: var(--text-dark);
+  border: 2px solid var(--tea-pink);
+  padding: 0.65rem 1.3rem;
+  border-radius: 999px;
+  font-family: 'Poppins', sans-serif;
+  font-size: 0.95rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.jar-btn:hover,
+.jar-btn.active {
+  background-color: var(--tea-pink);
+  color: var(--text-light);
+}
+
+.jar-display {
+  max-width: 780px;
+  margin: 0 auto;
+}
+
+.jar-controls {
+  display: flex;
+  justify-content: center;
+  gap: 0.8rem;
+  margin-bottom: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.action-btn {
+  background-color: var(--tea-pink);
+  color: var(--text-light);
+  border: none;
+  padding: 0.6rem 1.3rem;
+  border-radius: 999px;
+  font-family: 'Poppins', sans-serif;
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.action-btn:hover {
+  background-color: var(--tea-pink-dark);
+}
+
+.action-btn.outline {
+  background-color: transparent;
+  color: var(--tea-pink-dark);
+  border: 2px solid var(--tea-pink);
+}
+
+.action-btn.outline:hover {
+  background-color: var(--tea-pink-soft);
+}
+
+/* Tasbeeh Page */
+.tasbeeh-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+  gap: 1.5rem;
+}
+
+.tasbeeh-card {
+  background-color: var(--bg-card);
+  border: 2px solid var(--tea-pink);
+  border-radius: 18px;
+  padding: 1.8rem 1.4rem;
+  text-align: center;
+  box-shadow: var(--shadow-soft);
+}
+
+.tasbeeh-card .arabic-text {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 0.3rem;
+}
+
+.tasbeeh-card .urdu-text {
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.tasbeeh-count {
+  font-size: 2.3rem;
+  font-weight: 700;
+  color: var(--tea-pink-dark);
+  margin-bottom: 0.3rem;
+}
+
+.tasbeeh-target {
+  font-size: 0.88rem;
+  color: var(--text-muted);
+  margin-bottom: 1.2rem;
+}
+
+.tasbeeh-actions {
+  display: flex;
+  justify-content: center;
+  gap: 0.7rem;
+}
+
+/* Azkar Hub */
+.azkar-choice-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.5rem;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+/* Journaling Notepad */
+.journal-box {
+  max-width: 780px;
+  margin: 0 auto;
+  background-color: var(--bg-card);
+  border: 2px solid var(--tea-pink);
+  border-radius: 16px;
+  padding: 1.6rem;
+  box-shadow: var(--shadow-soft);
+}
+
+.journal-textarea {
+  width: 100%;
+  min-height: 320px;
+  padding: 1.2rem;
+  border: 1.5px solid var(--tea-pink-soft);
+  border-radius: 12px;
+  background-color: var(--bg-offwhite);
+  font-family: 'Poppins', sans-serif;
+  font-size: 1rem;
+  line-height: 1.8;
+  color: var(--text-dark);
+  resize: vertical;
+  margin-bottom: 1rem;
+}
+
+.journal-textarea:focus {
+  outline: none;
+  border-color: var(--tea-pink);
+}
+
+.journal-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+}
+
+.save-status {
+  font-size: 0.88rem;
+  color: var(--tea-pink-dark);
+}
+
+/* Footer */
+.site-footer {
+  background-color: var(--tea-pink);
+  color: var(--text-light);
+  text-align: center;
+  padding: 1.5rem 1rem;
+  margin-top: auto;
+}
+
+.site-footer p {
+  font-size: 0.95rem;
+  margin-bottom: 0.25rem;
+}
+
+.site-footer .footer-brand {
+  font-weight: 600;
+  font-size: 0.92rem;
+  color: #faeff1;
+}
+
+@media (max-width: 768px) {
+  .hero-inner {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-text p {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .hero-text h2 {
+    font-size: 2rem;
+  }
+
+  .site-header h1 {
+    font-size: 1.9rem;
+  }
+
+  .hero-images {
+    grid-template-columns: repeat(2, 1fr);
+    width: 100%;
+    max-width: 420px;
+  }
+
+  .image-frame img {
+    height: 280px;
+  }
+
+  .journey-row-top,
+  .journey-row-bottom {
+    grid-template-columns: 1fr;
+  }
+}

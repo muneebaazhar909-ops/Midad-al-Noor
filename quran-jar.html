@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quran Jar — Midad al Noor</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1>Midad al Noor</h1>
+    <p class="tagline">A journey towards peace, reflection, faith, and light</p>
+    <nav class="main-nav">
+      <a href="index.html">Home</a>
+      <a href="quran-jar.html" class="active">Quran Jar</a>
+      <a href="tasbeeh.html">Tasbeeh</a>
+      <a href="azkar.html">Azkar</a>
+      <a href="journaling.html">Journaling</a>
+      <a href="hadith.html">40 Ahadith</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="container">
+      <div class="page-intro">
+        <h2>Quran Jar</h2>
+        <p>Choose how your heart feels right now to read comforting verses from the Holy Quran.</p>
+      </div>
+
+      <div class="jar-categories">
+        <button class="jar-btn active" data-category="happiness">Happiness</button>
+        <button class="jar-btn" data-category="sadness">Sadness</button>
+        <button class="jar-btn" data-category="gratitude">Gratitude</button>
+        <button class="jar-btn" data-category="tawbah">Tawbah</button>
+        <button class="jar-btn" data-category="light">Light and Guidance</button>
+        <button class="jar-btn" data-category="anxious">Anxious</button>
+      </div>
+
+      <div class="jar-controls">
+        <button id="next-ayah-btn" class="action-btn">Next Ayah</button>
+        <button id="show-all-btn" class="action-btn outline">Show All 5 Ayat</button>
+      </div>
+
+      <div id="jar-output" class="jar-display"></div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p>May your heart always find peace in remembrance of Allah</p>
+    <p class="footer-brand">Midad al Noor - by Muneeba Azhar</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

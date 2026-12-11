@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Journaling — Midad al Noor</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1>Midad al Noor</h1>
+    <p class="tagline">A journey towards peace, reflection, faith, and light</p>
+    <nav class="main-nav">
+      <a href="index.html">Home</a>
+      <a href="quran-jar.html">Quran Jar</a>
+      <a href="tasbeeh.html">Tasbeeh</a>
+      <a href="azkar.html">Azkar</a>
+      <a href="journaling.html" class="active">Journaling</a>
+      <a href="hadith.html">40 Ahadith</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="container">
+      <div class="page-intro">
+        <h2>Journaling</h2>
+        <p>Write your daily reflections, duas, and moments of gratitude. Your notes save automatically in your browser.</p>
+      </div>
+
+      <div class="journal-box">
+        <textarea
+          id="journal-textarea"
+          class="journal-textarea"
+          placeholder="Write your thoughts, reflections, or a quiet dua here..."
+        ></textarea>
+        <div class="journal-footer">
+          <span id="save-status" class="save-status">Ready</span>
+          <button id="clear-journal-btn" class="action-btn outline">Clear Notepad</button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p>May your heart always find peace in remembrance of Allah</p>
+    <p class="footer-brand">Midad al Noor - by Muneeba Azhar</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
